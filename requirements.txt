@@ -1,0 +1,33 @@
+# Core
+streamlit
+requests
+numpy
+
+# LangGraph & LangChain
+langgraph
+langchain
+langchain-core
+
+# Vector DB & Retrieval
+chromadb
+sentence-transformers
+rank-bm25
+transformers
+
+# PDF / Docs
+pymupdf
+pdf2image
+pytesseract
+pillow
+docx2txt
+
+# Website crawling
+crawl4ai
+
+# YouTube Agent
+yt-dlp
+youtube-transcript-api
+openai-whisper
+
+# Utilities
+tqdm

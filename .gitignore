@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+rag_ui_env/
+rag_eval_env/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Chroma DB storage
+storage/
+storage/chroma_storage/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS junk
+Thumbs.db
+.DS_Store

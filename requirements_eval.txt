@@ -1,0 +1,25 @@
+# Core eval
+ragas==0.1.7
+langchain==0.1.16
+langchain-openai==0.1.3
+openai==1.14.3
+
+# HTTP
+httpx==0.28.1
+httpx-aiohttp==0.1.5
+requests
+
+# Dataset
+datasets
+pandas
+numpy
+
+# Vector DB
+chromadb==0.4.24
+
+# Embeddings & reranking
+sentence-transformers==2.6.1
+torch
+
+# Retrieval
+rank-bm25
